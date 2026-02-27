@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: brown;
+    text-align: center;
+}
+
+.contaner{
+    margin-top: 30px;
+}
+
+input{
+    padding: 8px;
+    width: 250px;
+}
+
+button{
+    padding: 8px 12px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#MovieResults{
+    margin-top:20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 180px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 6px;
+  }
+  
+  .card h3 {
+    font-size: 16px;
+    margin: 8px 0 4px;
+  }
+  
+  .card p {
+    font-size: 14px;
+    color: gray;
+  }
